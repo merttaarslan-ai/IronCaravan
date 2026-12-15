@@ -1,0 +1,16 @@
+{
+    "name": "Game.Simulation",
+    "rootNamespace": "IronCaravan.Simulation",
+    "references": [
+        "Game.Collections"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

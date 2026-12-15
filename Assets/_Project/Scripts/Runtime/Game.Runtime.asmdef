@@ -1,0 +1,21 @@
+{
+    "name": "Game.Runtime",
+    "rootNamespace": "IronCaravan.Runtime",
+    "references": [
+        "Game.Simulation",
+        "Game.Collections",
+        "Unity.InputSystem",
+        "Unity.Splines",
+        "Unity.Mathematics",
+        "Unity.Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
