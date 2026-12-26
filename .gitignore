@@ -31,3 +31,8 @@ sysinfo.txt
 # OS
 .DS_Store
 Thumbs.db
+
+# Downloaded CC0 packs, only for comparing
+/Kaynak/
+__pycache__/
+*.blend1
