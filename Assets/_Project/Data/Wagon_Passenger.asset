@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb75da35072124f4194b1c608a3fc947, type: 3}
+  m_Name: Wagon_Passenger
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.WagonDefinition
+  displayName: Passenger wagon
+  kind: 3
+  mass: 14
+  capacity: 6
+  price: 120
+  upgrades:
+  - Price: 80
+    Capacity: 8
+    TwoHolds: 0
+    CutSeconds: 0
+    VipFare: 0
+    SpeedFactor: 0
+    RewindSeconds: 0
+  - Price: 250
+    Capacity: 0
+    TwoHolds: 0
+    CutSeconds: 0
+    VipFare: 2
+    SpeedFactor: 0
+    RewindSeconds: 0
+  prefab: {fileID: 553778190025016035, guid: 67cc58568fe62854d8890bfda4ae6113, type: 3}
+  pictures:
+  - {fileID: 2800000, guid: 757d94e34ead6584d873853de42b9f86, type: 3}
+  - {fileID: 2800000, guid: c1209a7553abb354198dff3063bcaf65, type: 3}
+  - {fileID: 2800000, guid: 20e5ab09faa62ac4ea8504d6a5f3fd27, type: 3}
