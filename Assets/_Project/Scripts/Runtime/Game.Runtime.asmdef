@@ -6,8 +6,7 @@
         "Game.Collections",
         "Unity.InputSystem",
         "Unity.Splines",
-        "Unity.Mathematics",
-        "Unity.Cinemachine"
+        "Unity.Mathematics"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
