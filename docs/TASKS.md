@@ -2,24 +2,22 @@
 
 Two people, **A** and **B**. Both present data structures and Unity code.
 
-The game was first written as a whole and then split into 12 parts. The parts are merged **in this order**: each one depends only on the parts before it, so `main` compiles at every step.
+The game was first written as a whole, with AI assistance, and then split into two halves. Each person uploads one half from their own account and presents it. The halves need each other, so the game opens once both are merged.
 
-| Part | Who | Branch | Topic | Contents |
-|---|---|---|---|---|
-| 1 | A | `feature/array-stack` | Stack | `ArrayStack` and tests, `docs` |
-| 2 | B | `feature/ring-queue` | Queue | `RingQueue` and tests, `BannedApiTests` |
-| 3 | A | `feature/wagon-list` | Doubly linked list, ring buffer | `DoublyLinkedList`, `RingBuffer`, `InsertionSort`, `LinkedMergeSort` |
-| 4 | B | `feature/heap-and-sorting` | Heap, sorting | `MinHeap`, `MergeSort`, `QuickSort`, `TopK` |
-| 5 | A | `feature/track-editor` | Undo and redo with stacks, BFS | `Simulation/Track`, `TelegraphFeed`, `Phrases` (sorted array, binary search) |
-| 6 | B | `feature/station-market-route` | Queue, sorting, Dijkstra | Passengers, `Simulation/Market`, `Simulation/Route` |
-| 7 | A | `feature/train` | Linked list, ring buffer | `Simulation/Train`: wagons and their levels, riders, `TimeCompass` |
-| 8 | B | `feature/game-session` | Bringing the rules together, ScriptableObjects | `GameSession` with saving, freight stops (`FreightDock` uses `RingQueue`), `Runtime/Definitions` |
-| 9 | A | `feature/world-view` | Splines, LateUpdate, object pool | `GameDirector`, `SaveFile`, `ObjectPool`, views of track, train, camera, riders and stops |
-| 10 | B | `feature/menus-and-platform` | Screen stack, UI Toolkit | `Runtime/UI`, `UI/`, `PlatformView` |
-| 11 | A | `feature/world-scene` | Prefab Variants, scene | `Scripts/Editor`, `Prefabs`, `Data`, `Art`, `Blender`, `Scenes`, settings |
-| 12 | B | `feature/playmode-tests` | Play Mode tests | `Tests/PlayMode`, `PhrasesTests`, `GuideTests` |
+| Who | Branch | Topic | Contents |
+|---|---|---|---|
+| A | `feature/train-and-world` | Stack | `ArrayStack`, `docs` |
+| A | | Doubly linked list, ring buffer | `DoublyLinkedList`, `RingBuffer`, `InsertionSort`, `LinkedMergeSort` |
+| A | | Undo and redo with stacks, BFS | `Simulation/Track`, `TelegraphFeed`, `Phrases` (sorted array, binary search) |
+| A | | The train, riders, rewinding | `Simulation/Train`: wagons and their levels, `TimeCompass` |
+| A | | Unity side | `GameDirector`, views, `Runtime/UI`, `UI/`, `Scripts/Editor`, `Prefabs`, `Data`, `Art`, `Blender`, `Scenes`, settings |
+| B | `feature/data-and-session` | Queue | `RingQueue`, `BannedApiTests` |
+| B | | Heap, sorting | `MinHeap`, `MergeSort`, `QuickSort`, `TopK` |
+| B | | Passengers, market, Dijkstra | `Simulation/Station`, `Simulation/Market`, `Simulation/Route` |
+| B | | Rules of the game, ScriptableObjects | `GameSession` with saving, freight stops, `Runtime/Definitions` |
+| B | | Play Mode and translation tests | `Tests/PlayMode`, `PhrasesTests`, `GuideTests` |
 
-**Every pull request has** green tests, a Big-O note and the Profiler capture.
+Tests travel with the code they check. An earlier split into 12 smaller pull requests was closed and replaced by these two.
 
 ## Working rules
 

@@ -7,7 +7,7 @@ The Great Earthquake cut six cities off from each other. As engine driver Nevra 
 **Engine:** Unity 6 LTS (6000.3.30f1), URP, C#. **Platform:** PC. **Languages in the game:** English and Turkish.
 
 - [Game design: high concept, core loops, MVP, win and lose conditions, style, out of box](docs/GAME_DESIGN.md)
-- [How the work is split into 12 pull requests](docs/TASKS.md)
+- [How the work is split between two people](docs/TASKS.md)
 - [What replaced the built-in collections, and why](docs/DATA_STRUCTURES.md)
 
 ## What the player sees, what we wrote
