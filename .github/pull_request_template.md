@@ -1,20 +1,20 @@
-## Ne değişti?
+## What changed?
 
 
-## Hangi veri yapısı / algoritma, neden?
+## Which data structure or algorithm, and why?
 
 
-## Big-O notu
+## Big-O note
 
-| İşlem | Süre | Bellek |
+| Operation | Time | Memory |
 |---|---|---|
 |  |  |  |
 
-## Kontrol listesi
+## Checklist
 
-- [ ] Testler yeşil (Window > General > Test Runner)
-- [ ] Uç durumlar test edildi (boş, tek eleman, dolu, büyüme)
-- [ ] `Update` içinde çöp bellek yok, Profiler görüntüsü ekli (GC Alloc = 0 B)
-- [ ] Yasaklı koleksiyon / sıralama kullanılmadı
-- [ ] Her yeni dosyanın `.meta` dosyası da eklendi
-- [ ] Diğer ekip üyesi inceledi
+- [ ] Tests are green (Window > General > Test Runner)
+- [ ] Edge cases are tested (empty, one item, full, growing)
+- [ ] No garbage inside `Update`, Profiler capture attached (GC Alloc = 0 B)
+- [ ] No banned collection or sorting call
+- [ ] Every new file comes with its `.meta` file
+- [ ] The other team member reviewed it

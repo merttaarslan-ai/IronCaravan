@@ -1,0 +1,236 @@
+# English = Turkish. The English side is the key and has to match the game letter by letter.
+# {0}, {1} are filled in by the game. The big titles are set in a font without g-breve, s-cedilla and dotted capital I.
+
+# Menus
+Play = Oyna
+New game = Yeni oyun
+Erase this game? = Kayıt silinsin mi?
+Press again to start over = Baştan başlamak için yine bas
+Settings = Ayarlar
+Quit = Çık
+On from {0}, {1} gold = {0}, {1} altınla devam
+Paused = Mola
+Resume = Devam
+Standings = Sıralama
+Save and quit = Kaydet ve çık
+This trip is not saved = Bu yolculuk kaydedilmez
+English or Turkish = Oyunun dilini değiştirir
+Screen = Ekran
+Fill the screen or play in a window = Tam ekran ya da pencere
+Full screen = Tam ekran
+Window = Pencere
+Motion = Hareket
+Signs and numbers move or stand still = Tabela ve sayı hareketleri
+On = Açık
+Off = Kapalı
+Back = Geri
+Telegraph = Telgraf
+The quake cut six cities apart. = Deprem altı kenti birbirinden kopardı.
+Black Devotion will bring them back on the line. = Black Devotion onları yeniden hatta bağlayacak.
+Begin = Başla
+
+# Station
+Board all = Hepsini bindir
+Passengers = Yolcular
+Cargo = Yük
+Market = Pazar
+Train = Tren
+Workshop = Atölye
+Closed line = Kapalı hat
+Lay track = Ray döşe
+The canyon track is missing = Kanyonun rayları eksik
+Depart = Yola çık
+{0} waiting, 1 free seat = {0} bekleyen, 1 yer
+{0} waiting, {1} free seats = {0} bekleyen, {1} yer
+1 empty wagon = 1 boş vagon
+{0} empty wagons = {0} boş vagon
+All wagons loaded = Bütün vagonlar dolu
+No cargo wagon = Yük vagonu yok
+{0} of {1} wagons = {0}/{1} vagon
+I pay extra for {0}. = En çok şuna öderim: {0}.
+Passengers paid {0} gold. = Yolcular {0} altın ödedi.
+The riders kept {0} of your wagons. = Haydutlar {0} vagonunu aldı.
+
+# Market
+Fill all for me = Hepsini benim için doldur
+For sale: buy where it is cheap, sell where it is dear = Satılık mallar: ucuz yerden al, pahalı yerde sat
+worth {0} = değeri {0}
+Nothing to sell = Satacak mal yok
+Sell all for {0} gold = Hepsini {0} altına sat
+Good = Mal
+Price = Fiyat
+Change = Değişim
+Weight = Ağırlık
+Rarity = Nadirlik
+usual = normal
+{0}% dearer = %{0} pahalı
+{0}% cheaper = %{0} ucuz
+None left = Kalmadı
+Wagons full = Vagon dolu
+Too dear = Altın yetmez
+Buy {0} for {1} = {0} al: {1}
+wanted = aranan
+Sort by {0} = Sırala: {0}
+Salt = Tuz
+Coal = Kömür
+Wheat = Buğday
+Timber = Kereste
+Iron ore = Cevher
+Tea = Çay
+Copper = Bakır
+Honey = Bal
+Carpets = Halı
+Silk = İpek
+Saffron = Safran
+
+# Workshop
+Move forward = Öne al
+Move back = Geriye al
+Top speed {0}%. Heavy wagons close to the locomotive make the train faster. = En yüksek hız %{0}. Ağır vagonlar lokomotife yakınsa tren hızlanır.
+Heaviest first = Ağırlar öne
+Reverse the order = Sırayı ters çevir
+Carries one kind of good. = Tek çeşit mal taşır.
+Seats {0}. They pay on arrival. = {0} yolcu alır. Yolcular varınca öder.
+Riders need longer to cut the couplings next to it. = Haydutlar yanındaki bağlantıları daha zor keser.
+Engine = Lokomotif
+Passenger = Yolcu
+empty = boş
+{0}/{1} seats = {0}/{1} koltuk
+Buy for {0} = {0} altına al
+Your train: {0} of {1} wagons = Trenin: {0}/{1} vagon
+A new wagon goes behind the one you picked above. = Yeni vagon, yukarıda seçtiğinin arkasına eklenir.
+Buy a new wagon = Yeni vagon al
+Upgrade wagons = Vagonları yükselt
+{0}, level {1} = {0}, {1}. seviye
+Cargo wagon = Yük vagonu
+Passenger wagon = Yolcu vagonu
+Armored wagon = Zırhlı vagon
+Fitted = Takılı
+Now = Şu an
+{0} gold, {1} short = {0} altın, {1} eksik
+Later, {0} gold = Sonra, {0} altın
+{0}: {1} gold = {0}: {1} altın
+Fully upgraded = En üst seviyede
+Usual speed = Normal hız
+{0}% faster = %{0} daha hızlı
+Turns back {0} seconds = {0} saniye geri sarar
+{0} seats = {0} koltuk
+VIPs pay {0} times = Önemliler {0} kat öder
+Resists {0} seconds = {0} saniye dayanır
+One good, room for {0} = Tek mal, {0} ağırlık
+Two goods in one wagon = İki ayrı mal taşır
+Room for {0} = {0} ağırlık taşır
+Fit big cylinders = Büyük silindir tak
+Fit the clock = Saati tak
+Fit the luggage rack = Bagaj rafını tak
+Fit the parlour roof = Lüks çatıyı tak
+Fit side plates = Yan kalkanları tak
+Fit roof armor = Çatı zırhını tak
+Fit the divider = Bölmeyi tak
+Raise the sides = Kenarları yükselt
+
+# Map
+Where to? = Nereye?
+your route = yolun
+salt storm, half speed = tuz fırtınası, yarım hız
+closed = kapalı
+loading stop = yük durağı
+You are here = Buradasın
+Click the city you want to go to. Filled names are already connected. = Gitmek istediğin kente tıkla. Dolu renkli kentler bağlandı.
+No open line leads there. Lay the canyon track first: the city before it has the plan. = Oraya açık hat yok. Önce kanyon rayını döşe: plan bir önceki kentte.
+Depart for {0} = Yola çık: {0}
+The way = Yol
+, then  = , sonra 
+ and  =  ve 
+load {0}, unload {1} = yükle: {0}, sat: {1}
+pays extra for {0} = {0} için fazla öder
+Weather = Hava
+salt storm, the train runs at half speed = tuz fırtınası, tren yarım hızla gider
+Best places to sell goods from this market: {0}. = Bu pazarın malları en iyi burada satılır: {0}.
+
+# Canyon
+Canyon track = Kanyon rayı
+Connect S to G. Click an empty cell to lay a rail, click a rail to lift it. = S'yi G'ye bağla. Boş kareye tıkla, ray döşensin; raya tıkla, sökülsün.
+{0} of {1} rails used. = {0}/{1} ray kullanıldı.
+The track is connected. = Ray bağlandı.
+Undo (Ctrl+Z) = Geri al (Ctrl+Z)
+Redo (Ctrl+Y) = Yinele (Ctrl+Y)
+Open the line = Hattı aç
+
+# End
+Every city is back on the line = Bütün kentler yeniden hatta
+The journey ends here = Yolculuk burada bitti
+Black Devotion reached all {0} cities. You won. = Black Devotion {0} kentin hepsine ulaştı. Kazandın.
+The riders got away with your wagons {0} times. No city trusts you with its cargo any more. = Haydutlar vagonlarını {0} kez kaçırdı. Artık hiçbir kent sana yükünü emanet etmiyor.
+You have no wagons left and not enough gold to buy one. = Vagonun kalmadı, yenisini alacak altının da yok.
+Cities connected = Bağlanan kent
+Gold = Altın
+Robberies = Soygun
+Keep trading = Ticarete devam
+{0} of {1} = {0}/{1}
+{0} gold = {0} altın
+Updated when you sell cargo or reach a city. = Mal satınca ya da bir kente varınca güncellenir.
+Nevra (you) = Nevra (sen)
+
+# On the way
+Menu = Menü
+All cities connected = Bütün kentler bağlandı
+Connect all cities = Bütün kentleri bağla
+Lay the canyon line = Kanyon hattını döşe
+Robbed {0} of {1} = Soygun {0}/{1}
+km/h = km/sa
+rewind = geri sar
+Hold W to drive, Space to brake = Gaz için W, fren için Boşluk tuşunu basılı tut
+Riders! Click them = Haydutlar! Üstlerine tıkla
+Wagons cut off! Hold R = Vagonlar koptu! R'yi basılı tut
+Wagons cut off! Back up with S = Vagonlar koptu! S ile geri git
+Turning back time = Zaman geri sarılıyor
+Salt storm, half speed = Tuz fırtınası, yarım hız
+Black Devotion is under steam. Reconnect all {0} cities. = Black Devotion yola hazır. {0} kentin hepsini yeniden bağla.
+{0} ahead. Brake to load {1}. = {0} yaklaşıyor. Fren yap ve yükle: {1}.
+The canyon line is open. = Kanyon hattı açıldı.
+Riders closing in! = Haydutlar yaklaşıyor!
+Coupling cut! Back up to recouple, or turn back time. = Bağlantı kesildi! Geri gidip bağla ya da zamanı geri sar.
+Wagons recoupled. = Vagonlar yeniden bağlandı.
+Robbed of {0} wagon(s). Robbery {1} of {2}. = {0} vagon çalındı. Soygun {1}/{2}.
+{0} is connected. {1} of {2}. = {0} bağlandı. {1}/{2}.
+Every city is back on the line! = Bütün kentler yeniden hatta!
+Salt storm: {0} - {1}. = Tuz fırtınası: {0} - {1}.
+The Consortium halved prices in {0}. = Konsorsiyum fiyatları yarıya indirdi: {0}.
+
+# Freight stops
+Hold to load = Yüklemek için basılı tut
+Hold to sell = Satmak için basılı tut
+{0} here, room for {1} = Burada {0}, yerin {1}
+None on board = Trende yok
+{0} on board = Trende {0}
+Slow down to stop here = Durmak için yavaşla
+Hold Space to stop here = Durmak için Boşluk tuşunu tut
+Ready to load = Yüklemeye hazır
+Loading = Yükleniyor
+Unloading = Boşaltılıyor
+Wait for the next crate = Yeni sandığı bekle
+No room for this good = Bu mala yer yok
+Not enough gold = Altın yetmiyor
+Nothing to sell here = Burada satacak mal yok
+
+# People
+My furnace is hungry. = Ocağım aç.
+The sea took our pier. = Deniz iskelemizi aldı.
+Nights are cold up here. = Burada geceler soğuk olur.
+The quake cracked our bells. = Deprem çanlarımızı çatlattı.
+The wind took our bees. = Rüzgâr arılarımızı götürdü.
+Nothing stays fresh for long. = Burada hiçbir şey uzun süre taze kalmaz.
+
+# The arrow. Its font has no soft g, s with a cedilla or dotted capital I
+Passengers first = Önce yolcular
+Sell your load = Yükünü sat
+Buy this = Bunu al
+Off you go = Haydi yola
+Hold to drive = Basılı tut
+Hold to load it = Basılı tut
+Click = Tıkla
+Stop ahead = Az sonra dur
+Stop here = Burada dur
+A little further = Biraz daha
+Space = Boşluk

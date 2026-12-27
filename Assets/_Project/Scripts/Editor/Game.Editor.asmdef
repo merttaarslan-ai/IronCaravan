@@ -4,7 +4,10 @@
     "references": [
         "Game.Runtime",
         "Game.Simulation",
-        "Game.Collections"
+        "Game.Collections",
+        "Unity.InputSystem",
+        "Unity.Splines",
+        "Unity.Mathematics"
     ],
     "includePlatforms": [
         "Editor"
