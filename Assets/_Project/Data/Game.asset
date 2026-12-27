@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d870f2f2f75f38340a5eeba87fa855bb, type: 3}
+  m_Name: Game
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.GameDefinition
+  locomotive: {fileID: 11400000, guid: 56e8d7565a83e9e498e2b313457b5cab, type: 2}
+  cargo: {fileID: 11400000, guid: 4256a9b4b06d7734f8f850274d6e5653, type: 2}
+  armored: {fileID: 11400000, guid: b0b761d973b422649a9825cb170b654e, type: 2}
+  passenger: {fileID: 11400000, guid: 8b716052f99fc7c4da26cf47a04c2472, type: 2}
+  goods:
+  - {fileID: 11400000, guid: 5e21989a43d341142adaaa594b5ef3f5, type: 2}
+  - {fileID: 11400000, guid: 73cd2ed457dd35c469178d500f958ab8, type: 2}
+  - {fileID: 11400000, guid: e3b2452966247fe43a36f405a4d6fca3, type: 2}
+  - {fileID: 11400000, guid: a059dc47e3dd2bc47b94b423dbcc7d1f, type: 2}
+  - {fileID: 11400000, guid: 1aaee5a100c2be7478ba07843458ea1d, type: 2}
+  - {fileID: 11400000, guid: 14ddada26039e6549a02a8ccd898b928, type: 2}
+  - {fileID: 11400000, guid: e03485160497d2a46a11205ccf617fa7, type: 2}
+  - {fileID: 11400000, guid: a35409e09a612eb49857e2ab03be3f64, type: 2}
+  - {fileID: 11400000, guid: 9fec257dd903edc408b998b71714d213, type: 2}
+  - {fileID: 11400000, guid: b5febfc47b339fd4881ff4cf388a9757, type: 2}
+  - {fileID: 11400000, guid: 8ef17a6e7c64b9641927f3b7ab81782b, type: 2}
+  stations:
+  - {fileID: 11400000, guid: c18566aa5e0008843be2438a9163685b, type: 2}
+  - {fileID: 11400000, guid: 4d911370f1c4ee345af8792cacd59c7b, type: 2}
+  - {fileID: 11400000, guid: 127b1234cb0d5b84ab78a09942136334, type: 2}
+  - {fileID: 11400000, guid: 81f9c55d05757564fae14400fd307ff2, type: 2}
+  - {fileID: 11400000, guid: 906105168120d164cad3456d31be7c7a, type: 2}
+  - {fileID: 11400000, guid: ec9e3566a06fb8241bef03213dafb097, type: 2}
+  waves:
+  - {fileID: 11400000, guid: 73cccdb34bb6e1d46b6cbb353fc7b73f, type: 2}
+  - {fileID: 11400000, guid: e564d2c07ef9de8489288cb7bed9872b, type: 2}
+  - {fileID: 11400000, guid: 497a378d0949f1b4088295e846840962, type: 2}
+  turkish: {fileID: 4900000, guid: 62d61ad9fa17158498a83e8662b713dd, type: 3}
+  wagonSpacing: 5
+  startCargoWagons: 2
+  startGold: 300
+  marketStock: 6
+  maxRobberies: 3
+  seed: 1887
+  canyonRows:
+  - S.#.....
+  - ..#.##..
+  - .##.#...
+  - ......#.
+  - '##.#...G'
+  canyonTrackLimit: 11

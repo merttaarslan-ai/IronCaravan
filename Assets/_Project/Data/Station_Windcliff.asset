@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1829343e1e97b9844be2e49fb6b61ccb, type: 3}
+  m_Name: Station_Windcliff
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.StationDefinition
+  displayName: Windcliff
+  mapPosition: {x: -190, y: -210}
+  wanted: {fileID: 11400000, guid: a35409e09a612eb49857e2ab03be3f64, type: 2}
+  keeperName: Wren
+  keeperLine: The wind took our bees.
+  keeperFace: {fileID: 2800000, guid: 14fd42d6c0ff0ce41a154fd48021642e, type: 3}

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb75da35072124f4194b1c608a3fc947, type: 3}
+  m_Name: Wagon_Armored
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.WagonDefinition
+  displayName: Armored wagon
+  kind: 2
+  mass: 22
+  capacity: 0
+  price: 140
+  upgrades:
+  - Price: 100
+    Capacity: 0
+    TwoHolds: 0
+    CutSeconds: 15
+    VipFare: 0
+    SpeedFactor: 0
+    RewindSeconds: 0
+  - Price: 150
+    Capacity: 0
+    TwoHolds: 0
+    CutSeconds: 20
+    VipFare: 0
+    SpeedFactor: 0
+    RewindSeconds: 0
+  prefab: {fileID: 4167676294877174899, guid: dbfb7227d224f31488b34dfa474844ce, type: 3}
+  pictures:
+  - {fileID: 2800000, guid: d5df32ce41acef74cb0bf2d3170a1b91, type: 3}
+  - {fileID: 2800000, guid: ac142e330751f3541b05fca3697a7644, type: 3}
+  - {fileID: 2800000, guid: 513c8e2e686409e47917f3167db1df5b, type: 3}

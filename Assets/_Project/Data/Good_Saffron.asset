@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b6e2de87cd418d46b83aa72e78aa54d, type: 3}
+  m_Name: Good_Saffron
+  m_EditorClassIdentifier: Game.Runtime::IronCaravan.Runtime.GoodDefinition
+  displayName: Saffron
+  basePrice: 160
+  weight: 1
+  rarity: 5
+  crateMaterial: {fileID: 2100000, guid: 18a8c731af30b2242ba0e17a0758dd0d, type: 2}
